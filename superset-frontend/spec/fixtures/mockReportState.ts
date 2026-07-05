@@ -35,4 +35,4 @@ export default {
     },
   ],
   type: 'Report',
-};
+} as const;
